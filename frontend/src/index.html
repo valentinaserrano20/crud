@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado principal con estilos -->
+        <header class="header">
+            <h1 class="header__title">Gestor de Tareas</h1>
+            <p class="header__subtitle">CRUD con Vanilla JavaScript</p>
+        </header>
+        
+        <section class="form-section">
+            <div class="card">
+                <h2 class="card__title">Registrar Nueva Tarea</h2>
+                <!-- El formulario mantiene los ID exactos que pide el JS -->
+                <form id="todo-form" class="form">
+                    <div class="form__group">
+                        <label class="form__label">¿Qué hay que hacer?</label>
+                        <input type="text" id="todo-input" class="form__input" placeholder="Ej. Aprender a conectar una API" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Guardar Tarea</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Sección donde se listan las tareas con estilo de tarjetas -->
+        <section class="messages-section">
+            <div class="messages-header">
+                <h2 class="messages-header__title">Tareas Registradas</h2>
+            </div>
+            <!-- La lista mantiene su ID original -->
+            <ul id="todo-list" class="messages-container" style="list-style: none; padding: 0;"></ul>
+        </section>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
